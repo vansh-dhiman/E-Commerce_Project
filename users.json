@@ -1,0 +1,9 @@
+[
+  {
+    "name": "vansh",
+    "email": "vanshmehle004@gmail.com",
+    "password": "$2b$10$GJjU98hmhybvrM6w/VYMyOyRI0Sysg/lH7d0txP70HmN2p5SCRezW",
+    "isVerified": false,
+    "verificationToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InZhbnNobWVobGUwMDRAZ21haWwuY29tIiwiaWF0IjoxNzU1NDIxNDU3LCJleHAiOjE3NTU0MjIwNTd9.Ua2xowwEOHpXAgj1QsHO055NVoZ-LxNxhajyZRxDWyM"
+  }
+]
